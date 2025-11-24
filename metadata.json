@@ -1,0 +1,7 @@
+{
+  "name": "Copy of MediMitra",
+  "description": "An AI-powered healthcare companion helping users manage medicines, track health metrics, and understand prescriptions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
